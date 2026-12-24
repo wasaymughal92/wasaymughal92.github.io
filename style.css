@@ -1,0 +1,17 @@
+/*
+Theme Name: Abdul Wasay M. Portfolio
+Theme URI: https://simple-darkred-boar-97.hostingersite.com/
+Author: Abdul Wasay M.
+Author URI: https://simple-darkred-boar-97.hostingersite.com/
+Description: Dark burgundy editorial one-page portfolio for Abdul Wasay M. — WordPress Developer and Local SEO Expert. Floating pill header, giant-name hero with cartoon cut-out portrait, marquees, services, work, reviews, contact enquiries saved in wp-admin, light/dark toggle.
+Version: 7.0.43
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: abdul-wasay-portfolio
+Tags: portfolio, one-page, dark, custom-menu
+*/
+
+/* All front-end styles live in assets/css/main.css (enqueued in functions.php). */
